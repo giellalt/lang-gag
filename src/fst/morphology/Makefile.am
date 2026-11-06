@@ -70,10 +70,6 @@ if HAVE_SHARED_COMMON
 	$(MAKE) $(GENDIR)
 	$(AM_V_CP)cp -f $< $@
 
-generated_files/mul-$(GLANG)-%.lexc: $(gt_SHARED_common)/src/fst/stems/%.lexc
-	$(AM_V_at)$(MKDIR_P) generated_files
-	$(AM_V_CP)cp -f $< $@
-
 generated_files/mul-$(GLANG)-%.lexc: $(gt_SHARED_common)/src/fst/morphology/stems/%.lexc
 	$(AM_V_at)$(MKDIR_P) generated_files
 	$(AM_V_CP)cp -f $< $@
