@@ -1,6 +1,6 @@
 template = ""
-rev_id = 345
-template_sha = "f04ff6c72fd325cdfed0bbaee815bd2f43d847a7"
+rev_id = 347
+template_sha = "0abbb753346ac006449a9e9a7edc0d11ff7634ff"
 
 [replacements]
 __GLOTTOLOG_ID__ = "gaga1249"
